@@ -100,6 +100,7 @@ var FitParser = function () {
       var fieldDescriptions = [];
       var dive_gases = [];
       var course_points = [];
+      var jumps = [];
       var sports = [];
       var monitors = [];
       var stress = [];
@@ -173,6 +174,9 @@ var FitParser = function () {
           case 'course_point':
             course_points.push(message);
             break;
+          case 'jump':
+            jumps.push(message);
+            break;
           case 'sport':
             sports.push(message);
             break;
@@ -213,6 +217,7 @@ var FitParser = function () {
         sessions = (0, _helper.mapDataIntoSession)(sessions, laps);
         fitObj.activity.sessions = sessions;
         fitObj.activity.events = events;
+        fitObj.activity.jumps = jumps;
         fitObj.activity.hrv = hrv;
         fitObj.activity.device_infos = devices;
         fitObj.activity.developer_data_ids = applications;
@@ -231,6 +236,7 @@ var FitParser = function () {
         fitObj.hrv = hrv;
         fitObj.dive_gases = dive_gases;
         fitObj.course_points = course_points;
+        fitObj.jumps = jumps;
         fitObj.sports = sports;
         fitObj.devices = devices;
         fitObj.monitors = monitors;

@@ -82,6 +82,7 @@ export default class FitParser {
     const fieldDescriptions = [];
     const dive_gases = [];
     const course_points = [];
+    const jumps = [];
     const sports = [];
     const monitors = [];
     const stress = [];
@@ -153,6 +154,9 @@ export default class FitParser {
         case 'course_point':
           course_points.push(message);
           break;
+        case 'jump':
+          jumps.push(message);
+          break;
         case 'sport':
           sports.push(message);
           break;
@@ -193,6 +197,7 @@ export default class FitParser {
       sessions = mapDataIntoSession(sessions, laps);
       fitObj.activity.sessions = sessions;
       fitObj.activity.events = events;
+      fitObj.activity.jumps = jumps;
       fitObj.activity.hrv = hrv;
       fitObj.activity.device_infos = devices;
       fitObj.activity.developer_data_ids = applications;
@@ -211,6 +216,7 @@ export default class FitParser {
       fitObj.hrv = hrv;
       fitObj.dive_gases = dive_gases;
       fitObj.course_points = course_points;
+      fitObj.jumps = jumps;
       fitObj.sports = sports;
       fitObj.devices = devices;
       fitObj.monitors = monitors;

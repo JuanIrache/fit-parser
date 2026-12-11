@@ -60,6 +60,19 @@ export const FIT = {
     },
   },
   messages: {
+    285: {
+      name: 'jump',
+      253: { field: 'timestamp', type: 'date_time', scale: null, offset: 0, units: 's' },
+      0: { field: 'distance', type: 'float32', scale: null, offset: 0, units: 'm' },
+      1: { field: 'height', type: 'float32', scale: null, offset: 0, units: 'm' },
+      2: { field: 'rotations', type: 'uint8', scale: null, offset: 0, units: '' },
+      3: { field: 'hang_time', type: 'float32', scale: null, offset: 0, units: 's' },
+      4: { field: 'score', type: 'float32', scale: null, offset: 0, units: '' },
+      5: { field: 'position_lat', type: 'sint32', scale: null, offset: 0, units: 'semicircles' },
+      6: { field: 'position_long', type: 'sint32', scale: null, offset: 0, units: 'semicircles' },
+      7: { field: 'speed', type: 'uint16', scale: 1000, offset: 0, units: 'm/s' },
+      8: { field: 'enhanced_speed', type: 'uint32', scale: 1000, offset: 0, units: 'm/s' }
+    },
     0: {
       name: 'file_id',
       0: { field: 'type', type: 'file', scale: null, offset: '', units: '' },
